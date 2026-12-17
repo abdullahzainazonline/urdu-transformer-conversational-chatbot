@@ -1,0 +1,32 @@
+Urdu Chatbot Evaluation Report
+BLEU: 0.0441
+ROUGE-L: 0.0000
+chrF: 0.1780
+Perplexity: 2.3600
+
+Qualitative Examples:
+Input: ٭ ٭ اوقات تصور اور اصطلاح ایک ساتھ جنم لیتے ہیں۔ <eos>
+Predicted: جسے رہنا پہچانا ہماری گا رسم ملا مباحث کی
+Ground Truth: غالب تمہیں کہو کہ ملے گا جواب کیا
+Fluency: 3, Relevance: 3, Adequacy: 3
+---
+Input: <sos> اس سے ہم کیا نتیجہ اخذ کر ٭ ٭ <eos>
+Predicted: اس کی تعلق تھا ہے۔ نقطہ ہو گیا ہے۔
+Ground Truth: ان کا نکاح قايم ہے یا باطل ہو گیا ہے؟
+Fluency: 3, Relevance: 3, Adequacy: 3
+---
+Input: <sos> اب شاید وہاں ٭ کی دکان ہے۔ <eos>
+Predicted: اب اب بتايیں کی ہے۔ کی
+Ground Truth: لیکن بات مزاج کی ہے۔
+Fluency: 3, Relevance: 3, Adequacy: 3
+---
+Input: <sos> روس کے ٭ ٭ “رسول ھمزہ توف“ کی خوبصورت نظم <eos>
+Predicted: لیکن نے پکھا رہا ہے۔
+Ground Truth: ٹام ناشتہ پکھا رہا ہے۔
+Fluency: 3, Relevance: 3, Adequacy: 3
+---
+Input: <sos> اس نے اچانک اپنے ٭ ٭ ہجوم میں دیکھ لیا <eos>
+Predicted: جو جو دیا گیا کويی کیا میں
+Ground Truth: پھر کہہ دیا کہ تمھارے دل میں <unk> ہے ۔
+Fluency: 3, Relevance: 3, Adequacy: 3
+---
