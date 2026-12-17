@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urdu-transformer-conversational-chatbot"
+version = "1.0.0"
+description = "Transformer Encoder-Decoder built from scratch in PyTorch for Urdu Conversational AI"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Abdullah Zain"}
+]
+keywords = ["nlp", "urdu", "transformer", "chatbot", "pytorch", "streamlit", "gradio"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
