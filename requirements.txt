@@ -1,0 +1,17 @@
+# Core Deep Learning & Data
+torch>=1.13.1
+numpy>=1.22.0
+pandas>=1.4.0
+scikit-learn>=1.0.2
+
+# NLP Evaluation Metrics
+nltk>=3.7
+rouge-score>=0.1.2
+sacrebleu>=2.3.0
+
+# Interactive Web UIs
+streamlit>=1.22.0
+gradio>=3.50.0
+
+# Testing
+pytest>=7.4.0
