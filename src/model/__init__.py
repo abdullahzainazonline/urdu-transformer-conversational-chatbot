@@ -2,6 +2,7 @@
 
 from .attention import MultiHeadAttention
 from .layers import DecoderLayer, EncoderLayer, FeedForward, PositionalEncoding
+from .transformer import Transformer
 
 __all__ = [
     "MultiHeadAttention",
@@ -9,4 +10,5 @@ __all__ = [
     "FeedForward",
     "EncoderLayer",
     "DecoderLayer",
+    "Transformer",
 ]
